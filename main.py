@@ -55,7 +55,7 @@ def submit_form():
     address = request.form['address']
     date = request.form['date']
 
-    #save
+    #sav
     with open("form.txt", 'a', encoding="utf-8") as f:
         f.write(f"\nname: {name}\nemail: {email}\naddress: {address}\ndate: {date}\n")
 
